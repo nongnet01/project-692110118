@@ -4,22 +4,25 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Student Directory | Students</title>
+  <link rel="stylesheet" href="../static/css/style.css">
 </head>
 <body>
   <header>
-    <a href="home.html">Student Directory</a>
-    <nav aria-label="Main">
+    <a class="brand" href="home.html"><span class="logo"></span>Student Directory</a>
+    <nav class="nav" aria-label="Main">
       <ul>
         <li><a href="home.html">Home</a></li>
         <li><a href="register.html">Register</a></li>
-        <li><a href="students.html" aria-current="page">Students</a></li>
+        <li><a href="students.html" class="active" aria-current="page">Students</a></li>
       </ul>
     </nav>
   </header>
 
-  <main>
-    <h1>Students</h1>
-    <a href="register.html">+ Add student</a>
+  <main class="page">
+    <div class="page-header">
+      <h1>Students</h1>
+      <a class="btn" href="register.html">+ Add student</a>
+    </div>
     <table>
       <caption>Registered students (sample data)</caption>
       <thead>
@@ -27,27 +30,23 @@
           <th scope="col">Name</th>
           <th scope="col">Email</th>
           <th scope="col">Status</th>
-          <th scope="col">Profile</th>
         </tr>
       </thead>
       <tbody>
         <tr>
-          <td>Doe, Jane</td>
+          <td><a href="profile.html">Doe, Jane</a></td>
           <td>jane.doe@example.com</td>
-          <td>Valid</td>
-          <td><a href="profile.html">View</a></td>
+          <td><span class="badge badge-valid"><span class="dot"></span>Valid</span></td>
         </tr>
         <tr>
-          <td>Smith, John</td>
+          <td><a href="profile.html">Smith, John</a></td>
           <td>john.smith@example.org</td>
-          <td>Valid</td>
-          <td><a href="profile.html">View</a></td>
+          <td><span class="badge badge-valid"><span class="dot"></span>Valid</span></td>
         </tr>
         <tr>
-          <td>Lee, Sam</td>
+          <td><a href="profile.html">Lee, Sam</a></td>
           <td>sam.lee@example</td>
-          <td>Invalid</td>
-          <td><a href="profile.html">View</a></td>
+          <td><span class="badge badge-invalid"><span class="dot"></span>Invalid</span></td>
         </tr>
       </tbody>
     </table>
