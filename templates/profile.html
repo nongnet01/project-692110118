@@ -4,19 +4,19 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Student Directory — Jane Doe</title>
-  <link rel="stylesheet" href="../static/css/style.css">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
 </head>
 <body>
   <header>
-    <a class="brand" href="home.html">
+    <a class="brand" href="{{ url_for('home') }}">
       <span class="logo"></span>
       Student Directory
     </a>
     <nav class="nav">
       <ul>
-        <li><a href="home.html">Home</a></li>
-        <li><a href="register.html">Register</a></li>
-        <li><a href="students.html" class="active">Students</a></li>
+        <li><a href="{{ url_for('home') }}">Home</a></li>
+        <li><a href="{{ url_for('register') }}">Register</a></li>
+        <li><a href="{{ url_for('students') }}" class="active">Students</a></li>
       </ul>
     </nav>
   </header>
@@ -27,7 +27,7 @@
         <figure>
           <img class="avatar"
                alt="Jane Doe"
-               src="../static/jane-doe.jpg"
+               src="{{ url_for('static', filename='img/jane-doe.jpg') }}"
                width="160" height="160">
           <figcaption>Jane Doe &middot; 6601001</figcaption>
         </figure>
@@ -104,7 +104,7 @@
           </tfoot>
         </table>
 
-        <p><a href="students.html">&larr; Back to students</a></p>
+        <p><a href="{{ url_for('students') }}">&larr; Back to students</a></p>
       </div>
     </div>
   </main>
